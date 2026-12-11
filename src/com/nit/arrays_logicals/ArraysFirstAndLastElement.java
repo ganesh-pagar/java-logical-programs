@@ -8,10 +8,11 @@ public static void main(String[] args)
 ArrayList<String> arrayList = new
 ArrayList<>();
 arrayList.add("Apple");
-arrayList.add("Banana");
+arrayList.add("Banana"); 
 arrayList.add("Cherry");
-arrayList.add("Date");
-arrayList.add("Elderberry");
+ arrayList.add("Date"); 
+ arrayList.add("Elderberry");
+ 
 
 if (!arrayList.isEmpty())
 
@@ -23,7 +24,7 @@ System.out.println("The Last element is  : " + lastElement);
 } 
 else
 {
-System.out.println("The ArrayList is empty.");
+System.out.println("ArrayList Are empty");
 }
 }
 }
