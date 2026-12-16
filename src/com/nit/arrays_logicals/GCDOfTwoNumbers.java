@@ -3,9 +3,11 @@ package com.nit.arrays_logicals;
 
 import java.util.Scanner;
 
-public class GCDOfTwoNumbers {
+public class GCDOfTwoNumbers 
+{
 
-    public static void main(String[] args) {
+    public static void main(String[] args)
+    {
 
         Scanner scanner = new Scanner(System.in);
 
@@ -17,9 +19,11 @@ public class GCDOfTwoNumbers {
 
         int gcd = 1;
 
-        for (int i = 1; i <= num1 && i <= num2; i++) {
+        for (int i = 1; i <= num1 && i <= num2; i++)
+        {
 
-            if (num1 % i == 0 && num2 % i == 0) {
+            if (num1 % i == 0 && num2 % i == 0) 
+            {
                 gcd = i;
             }
         }
