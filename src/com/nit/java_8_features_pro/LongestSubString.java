@@ -6,7 +6,7 @@ public class LongestSubString {
 
 	public static void main(String[] args) {
 
-		String str = "Java Programming";
+		String str = "AI ,Machine Learning:";
 
 		HashSet<Character> set = new HashSet<>();
 
