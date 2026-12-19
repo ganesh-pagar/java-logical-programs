@@ -4,7 +4,7 @@ public class  SumOfArrays
 {
 public static void main(String[] args) 
 {
-String[] array = {"Java","90","100"};
+String[] array = {"python","56","AI"};
 
 int sum = sumIntegers(array);
 System.out.println("Sum of integers in the array: " + sum);

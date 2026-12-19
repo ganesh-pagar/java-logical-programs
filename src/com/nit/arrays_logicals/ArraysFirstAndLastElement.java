@@ -8,10 +8,9 @@ public static void main(String[] args)
 ArrayList<String> arrayList = new
 ArrayList<>();
 arrayList.add("Apple");
-arrayList.add("Banana"); 
 arrayList.add("Cherry");
  arrayList.add("Date"); 
- arrayList.add("Elderberry");
+ arrayList.add("Banana");
  
 
 if (!arrayList.isEmpty())
