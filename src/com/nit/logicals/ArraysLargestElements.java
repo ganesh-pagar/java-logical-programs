@@ -5,7 +5,7 @@ public class ArraysLargestElements {
 
     public static void main(String[] args) {
 
-        int[] numbers = {10, 25, 5, 45, 30};
+        int[] numbers = {40,50,90,77};
 
         int largest = numbers[0];
 
