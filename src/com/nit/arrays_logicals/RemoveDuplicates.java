@@ -14,7 +14,7 @@ public class RemoveDuplicates {
             System.out.print(arr[i] + " ");
         }
 
-        System.out.println("\nArray after removing duplicates:");
+        System.out.println("\n aftyer arrays dublicates ");
 
         for (int i = 0; i < arr.length; i++) {
 
