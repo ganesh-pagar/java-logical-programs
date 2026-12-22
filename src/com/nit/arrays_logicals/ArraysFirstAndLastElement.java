@@ -9,7 +9,7 @@ ArrayList<String> arrayList = new
 ArrayList<>();
 arrayList.add("Apple");
 arrayList.add("Cherry");
- arrayList.add("Date"); 
+ arrayList.add("JAva"); 
  arrayList.add("Banana");
  
 
